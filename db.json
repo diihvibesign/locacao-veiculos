@@ -1,0 +1,251 @@
+{
+  "marcas": [
+    { "id": "1", "nome": "Volkswagen" },
+    { "id": "2", "nome": "Toyota" },
+    { "id": "3", "nome": "Fiat" },
+    { "id": "4", "nome": "Jeep" },
+    { "id": "5", "nome": "Hyundai" }
+  ],
+  "categorias": [
+    { "id": "1", "nome": "Econômico", "valorLocacao": 120.0 },
+    { "id": "2", "nome": "Intermediário", "valorLocacao": 185.0 },
+    { "id": "3", "nome": "SUV", "valorLocacao": 260.0 },
+    { "id": "4", "nome": "Executivo", "valorLocacao": 340.0 }
+  ],
+  "modelos": [
+    { "id": "1", "nome": "Polo Track", "ano": 2025, "marcaId": "1", "categoriaId": "1" },
+    { "id": "2", "nome": "Corolla XEi", "ano": 2025, "marcaId": "2", "categoriaId": "4" },
+    { "id": "3", "nome": "Cronos Drive", "ano": 2024, "marcaId": "3", "categoriaId": "2" },
+    { "id": "4", "nome": "Compass Longitude", "ano": 2025, "marcaId": "4", "categoriaId": "3" },
+    { "id": "5", "nome": "HB20 Comfort", "ano": 2024, "marcaId": "5", "categoriaId": "1" }
+  ],
+  "veiculos": [
+    {
+      "id": "1",
+      "chassi": "9BWZZZ377VT004251",
+      "placa": "ABC1D23",
+      "anoFabricacao": 2025,
+      "cor": "Prata",
+      "kmRodado": 15420,
+      "modeloId": "1"
+    },
+    {
+      "id": "2",
+      "chassi": "9BRBL3HE5P0198422",
+      "placa": "DEF4G56",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 22800,
+      "modeloId": "2"
+    },
+    {
+      "id": "3",
+      "chassi": "8AP359AF2RU314890",
+      "placa": "GHI7J89",
+      "anoFabricacao": 2024,
+      "cor": "Branco",
+      "kmRodado": 31250,
+      "modeloId": "3"
+    },
+    {
+      "id": "4",
+      "chassi": "988675126RK508913",
+      "placa": "JKL2M34",
+      "anoFabricacao": 2025,
+      "cor": "Cinza Grafite",
+      "kmRodado": 11900,
+      "modeloId": "4"
+    },
+    {
+      "id": "5",
+      "chassi": "9BHBG51CAKP882104",
+      "placa": "MNO5P67",
+      "anoFabricacao": 2024,
+      "cor": "Vermelho",
+      "kmRodado": 42150,
+      "modeloId": "5"
+    },
+    {
+      "id": "6",
+      "chassi": "9BWAB45U7PT129876",
+      "placa": "QRS8T90",
+      "anoFabricacao": 2025,
+      "cor": "Azul",
+      "kmRodado": 8740,
+      "modeloId": "1"
+    }
+  ],
+  "manutencoes": [
+    {
+      "id": "1",
+      "data": "2026-10-12",
+      "descricao": "Revisão preventiva de 15.000 km — troca de óleo, filtro de ar e alinhamento",
+      "valor": 680.0,
+      "veiculoId": "1",
+      "emAndamento": false
+    },
+    {
+      "id": "2",
+      "data": "2026-11-05",
+      "descricao": "Substituição das pastilhas de freio dianteiras e balanceamento",
+      "valor": 540.0,
+      "veiculoId": "3",
+      "emAndamento": false
+    },
+    {
+      "id": "3",
+      "data": "2026-12-01",
+      "descricao": "Manutenção corretiva no sistema de ar-condicionado e revisão elétrica",
+      "valor": 920.0,
+      "veiculoId": "5",
+      "emAndamento": true
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Mariana Costa Oliveira",
+      "cpf": "384.912.605-14",
+      "cnh": "04829173650",
+      "validadeCnh": "2029-08-20",
+      "telefone": "(11) 98742-3105",
+      "email": "mariana.oliveira@email.com",
+      "endereco": "Rua Vergueiro, 1420 — Vila Mariana, São Paulo/SP"
+    },
+    {
+      "id": "2",
+      "nome": "Carlos Eduardo Mendes",
+      "cpf": "219.450.873-88",
+      "cnh": "07361928401",
+      "validadeCnh": "2028-04-15",
+      "telefone": "(21) 99124-5580",
+      "email": "carlos.mendes@email.com",
+      "endereco": "Av. Nossa Senhora de Copacabana, 815 — Rio de Janeiro/RJ"
+    },
+    {
+      "id": "3",
+      "nome": "Fernanda Ribeiro Santos",
+      "cpf": "512.789.304-02",
+      "cnh": "09184726355",
+      "validadeCnh": "2027-11-30",
+      "telefone": "(31) 98311-9044",
+      "email": "fernanda.santos@email.com",
+      "endereco": "Rua da Bahia, 2100 — Lourdes, Belo Horizonte/MG"
+    },
+    {
+      "id": "4",
+      "nome": "Roberto Almeida Nogueira",
+      "cpf": "648.103.927-49",
+      "cnh": "02938475612",
+      "validadeCnh": "2025-06-10",
+      "telefone": "(41) 99655-1208",
+      "email": "roberto.nogueira@email.com",
+      "endereco": "Av. Batel, 1550 — Batel, Curitiba/PR"
+    }
+  ],
+  "locacoes": [
+    {
+      "id": "1",
+      "dataRetirada": "2026-11-10T09:00",
+      "dataDevolucaoPrevista": "2026-11-14T09:00",
+      "dataDevolucaoReal": "2026-11-14T10:30",
+      "kmRetirada": 22150,
+      "kmDevolucao": 22800,
+      "valorTotal": 1360.0,
+      "status": "FINALIZADA",
+      "clienteId": "1",
+      "veiculoId": "2"
+    },
+    {
+      "id": "2",
+      "dataRetirada": "2026-11-30T10:00",
+      "dataDevolucaoPrevista": "2026-12-05T10:00",
+      "kmRetirada": 11900,
+      "valorTotal": 1300.0,
+      "status": "ABERTA",
+      "clienteId": "2",
+      "veiculoId": "4"
+    }
+  ],
+  "contratos": [
+    {
+      "id": "1",
+      "numero": "CTR-2026-0001",
+      "dataEmissao": "2026-11-10",
+      "termos": "Contrato de locação de veículo nº CTR-2026-0001 firmado entre AutoGest Locadora e Mariana Costa Oliveira (CPF 384.912.605-14). Veículo: Toyota Corolla XEi, placa DEF4G56. Retirada em 10/11/2026 com devolução prevista em 14/11/2026. Diária da categoria Executivo: R$ 340,00. O locatário responsabiliza-se pela conservação do veículo, multas de trânsito no período e devolução com o mesmo nível de combustível registrado na vistoria de retirada.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "numero": "CTR-2026-0002",
+      "dataEmissao": "2026-11-30",
+      "termos": "Contrato de locação de veículo nº CTR-2026-0002 firmado entre AutoGest Locadora e Carlos Eduardo Mendes (CPF 219.450.873-88). Veículo: Jeep Compass Longitude, placa JKL2M34. Retirada em 30/11/2026 com devolução prevista em 05/12/2026. Diária da categoria SUV: R$ 260,00. O locatário responsabiliza-se pela conservação do veículo, multas de trânsito no período e devolução com o mesmo nível de combustível registrado na vistoria de retirada.",
+      "locacaoId": "2"
+    }
+  ],
+  "vistorias": [
+    {
+      "id": "1",
+      "tipo": "RETIRADA",
+      "data": "2026-11-10T09:00",
+      "km": 22150,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Veículo entregue limpo, sem avarias na lataria, estepe e documentos conferidos.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "tipo": "DEVOLUCAO",
+      "data": "2026-11-14T10:30",
+      "km": 22800,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Devolvido em perfeitas condições, sem avarias, tanque cheio.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "3",
+      "tipo": "RETIRADA",
+      "data": "2026-11-30T10:00",
+      "km": 11900,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Lataria intacta, pneus calibrados, kit de emergência conferido.",
+      "locacaoId": "2"
+    }
+  ],
+  "pagamentos": [
+    {
+      "id": "1",
+      "data": "2026-11-10T09:10",
+      "valor": 500.0,
+      "forma": "CARTAO_CREDITO",
+      "status": "PAGO",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "data": "2026-11-14T10:35",
+      "valor": 860.0,
+      "forma": "PIX",
+      "status": "PAGO",
+      "locacaoId": "1"
+    },
+    {
+      "id": "3",
+      "data": "2026-11-30T10:05",
+      "valor": 500.0,
+      "forma": "PIX",
+      "status": "PAGO",
+      "locacaoId": "2"
+    }
+  ],
+  "notasFiscais": [
+    {
+      "id": "1",
+      "numero": "NF-2026-0001",
+      "serie": "001",
+      "dataEmissao": "2026-11-14",
+      "valor": 1360.0,
+      "locacaoId": "1"
+    }
+  ]
+}

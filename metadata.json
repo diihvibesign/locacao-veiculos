@@ -1,0 +1,6 @@
+{
+  "name": "AutoGest — Sistema de Locação de Veículos",
+  "description": "Sistema completo de gestão de locadora de veículos desenvolvido em React, TypeScript, Bootstrap e JSON Server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
